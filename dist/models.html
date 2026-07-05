@@ -1,0 +1,1225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100;200;300;400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <title>Velora | Models</title>
+
+</head>
+
+<body class="bg-[#050505] text-white font-[Outfit] overflow-x-hidden">
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header class="fixed top-0 left-0 w-full z-50 bg-black/30 backdrop-blur-xl border-b border-white/10">
+        <nav
+            class="max-w-[1600px] mx-auto flex items-center justify-between px-3 sm:px-4 md:px-6 lg:px-8 py-1.5 sm:py-2 md:py-3">
+
+            <!-- Logo -->
+            <div class="flex items-center">
+                <img src="../images/logo.png" alt="Velora Logo"
+                    class="w-6 h-6 sm:w-8 sm:h-8 md:w-10 md:h-10 lg:w-14 lg:h-14 object-contain">
+                <h1 class="-ml-1 md:-ml-2 text-base sm:text-lg md:text-xl lg:text-2xl font-bold tracking-tight">Velora
+                </h1>
+            </div>
+
+            <!-- Navigation - Hidden on mobile, visible on large screens -->
+            <ul
+                class="hidden lg:flex items-center gap-4 xl:gap-6 2xl:gap-10 text-[11px] xl:text-[12px] 2xl:text-[13px] font-medium">
+                <li><a href="index.html"
+                        class="relative hover:text-yellow-400 duration-300 after:absolute after:left-0 after:-bottom-2 after:w-0 after:h-[2px] after:bg-yellow-400 after:duration-300 hover:after:w-full">Home</a>
+                </li>
+                <li><a href="models.html"
+                        class="relative text-yellow-400 duration-300 after:absolute after:left-0 after:-bottom-2 after:w-full after:h-[2px] after:bg-yellow-400">Models</a>
+                </li>
+                <li><a href="about.html"
+                        class="relative hover:text-yellow-400 duration-300 after:absolute after:left-0 after:-bottom-2 after:w-0 after:h-[2px] after:bg-yellow-400 after:duration-300 hover:after:w-full">About</a>
+                </li>
+                <li><a href="services.html"
+                        class="relative hover:text-yellow-400 duration-300 after:absolute after:left-0 after:-bottom-2 after:w-0 after:h-[2px] after:bg-yellow-400 after:duration-300 hover:after:w-full">Services</a>
+                </li>
+                <li><a href="contact.html"
+                        class="relative hover:text-yellow-400 duration-300 after:absolute after:left-0 after:-bottom-2 after:w-0 after:h-[2px] after:bg-yellow-400 after:duration-300 hover:after:w-full">Contact</a>
+                </li>
+            </ul>
+
+            <!-- Right Side -->
+            <div class="flex items-center gap-1.5 sm:gap-2 md:gap-3">
+                <button
+                    class="hidden sm:block px-2 sm:px-3 md:px-4 py-1 md:py-1.5 rounded-full border border-yellow-500 text-[8px] sm:text-[9px] md:text-[10px] lg:text-xs hover:bg-yellow-500 hover:text-black transition duration-300">
+                    Book Test Drive
+                </button>
+                <button class="text-base sm:text-lg md:text-xl lg:text-2xl hover:text-yellow-400 transition">
+                    <i class="fa-solid fa-bars"></i>
+                </button>
+            </div>
+
+        </nav>
+    </header>
+
+    <!-- ================= PAGE HEADER ================= -->
+
+<main class="pt-16 md:pt-20">
+
+    <!-- ================= BACK TO HOME ================= -->
+    <div class="max-w-[1600px] mx-auto px-4 md:px-8 pt-4">
+        <a href="./index.html" class="inline-flex items-center gap-2 text-gray-400 hover:text-yellow-400 transition duration-300 text-sm">
+    <i class="fa-solid fa-arrow-left"></i>
+    Back to Home
+</a>
+    </div>
+    <!-- ================= BACK TO HOME END ================= -->
+
+    <section class="relative py-16 md:py-24 px-4 md:px-8 bg-[#050505]">
+
+        <div class="max-w-[1600px] mx-auto text-center">
+
+            <p class="uppercase tracking-[6px] text-yellow-400 text-[11px] md:text-sm font-medium mb-3">
+                Our Collection
+            </p>
+
+            <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold">
+                All
+                <span class="text-yellow-400">Models</span>
+            </h1>
+
+            <div class="w-16 md:w-24 h-[2px] bg-yellow-400 mx-auto mt-4"></div>
+
+            <p class="text-gray-400 mt-4 max-w-2xl mx-auto text-sm md:text-base">
+                Explore our complete lineup of luxury vehicles, each designed to deliver an extraordinary driving
+                experience.
+            </p>
+
+        </div>
+
+    </section>
+
+</main>
+
+    <!-- ================= MODELS GRID ================= -->
+
+    <section class="py-10 md:py-14 px-4 md:px-8 bg-[#050505]">
+
+        <div class="max-w-[1600px] mx-auto">
+
+            <div id="modelsGrid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8">
+
+                <!-- Initial 6 Models -->
+                <div
+                    class="model-card group bg-[#111111] rounded-2xl overflow-hidden border border-white/10 hover:border-yellow-400/40 transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_20px_60px_rgba(245,197,66,0.1)]">
+
+                    <div class="relative overflow-hidden h-52 md:h-64 bg-[#0a0a0a]">
+                        <img src="../images/M1.jpg" alt="Velora GT"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div
+                            class="absolute top-3 md:top-4 right-3 md:right-4 bg-yellow-400 text-black px-2.5 md:px-3.5 py-0.5 md:py-1 rounded-full text-[10px] md:text-xs font-semibold">
+                            $189,900
+                        </div>
+                    </div>
+
+                    <div class="p-4 md:p-6">
+                        <div class="flex justify-between items-start mb-1">
+                            <div>
+                                <h3
+                                    class="text-xl md:text-2xl font-bold text-white group-hover:text-yellow-400 transition-colors">
+                                    Velora GT
+                                </h3>
+                                <p class="text-gray-400 text-sm">Sports Coupe</p>
+                            </div>
+                            <div class="flex items-center gap-0.5 text-yellow-400 text-xs">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-3 gap-3 py-4 border-t border-white/5 mt-4">
+                            <div class="text-center">
+                                <p class="text-yellow-400 font-bold text-sm">510</p>
+                                <p class="text-gray-500 text-[9px] uppercase">HP</p>
+                            </div>
+                            <div class="text-center">
+                                <p class="text-yellow-400 font-bold text-sm">320</p>
+                                <p class="text-gray-500 text-[9px] uppercase">KM/H</p>
+                            </div>
+                            <div class="text-center">
+                                <p class="text-yellow-400 font-bold text-sm">3.2s</p>
+                                <p class="text-gray-500 text-[9px] uppercase">0-100</p>
+                            </div>
+                        </div>
+
+                        <button
+                            onclick="openModal('Velora GT', 'Sports Coupe', '$189,900', '510', '320', '3.2s', '../images/model1.png', 'The Velora GT delivers breathtaking performance with its 510 horsepower engine, reaching 0-100 km/h in just 3.2 seconds.')"
+                            class="w-full py-2.5 rounded-xl border border-yellow-400/30 text-sm font-medium hover:bg-yellow-400 hover:text-black transition-all duration-300 group-hover:border-yellow-400">
+                            View Details
+                            <i class="fa-solid fa-arrow-right ml-2 text-xs"></i>
+                        </button>
+                    </div>
+
+                </div>
+
+                <!-- Model Card 2 -->
+                <div
+                    class="model-card group bg-[#111111] rounded-2xl overflow-hidden border border-white/10 hover:border-yellow-400/40 transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_20px_60px_rgba(245,197,66,0.1)]">
+
+                    <div class="relative overflow-hidden h-52 md:h-64 bg-[#0a0a0a]">
+                        <img src="../images/M2.jpg" alt="Velora Sport"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div
+                            class="absolute top-3 md:top-4 right-3 md:right-4 bg-yellow-400 text-black px-2.5 md:px-3.5 py-0.5 md:py-1 rounded-full text-[10px] md:text-xs font-semibold">
+                            $229,500
+                        </div>
+                        <div
+                            class="absolute top-3 md:top-4 left-3 md:left-4 bg-green-500 text-white px-1.5 md:px-2.5 py-0.5 rounded-full text-[8px] md:text-[10px] font-semibold">
+                            New
+                        </div>
+                    </div>
+
+                    <div class="p-4 md:p-6">
+                        <div class="flex justify-between items-start mb-1">
+                            <div>
+                                <h3
+                                    class="text-xl md:text-2xl font-bold text-white group-hover:text-yellow-400 transition-colors">
+                                    Velora Sport
+                                </h3>
+                                <p class="text-gray-400 text-sm">Convertible</p>
+                            </div>
+                            <div class="flex items-center gap-0.5 text-yellow-400 text-xs">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star-half-stroke"></i>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-3 gap-3 py-4 border-t border-white/5 mt-4">
+                            <div class="text-center">
+                                <p class="text-yellow-400 font-bold text-sm">480</p>
+                                <p class="text-gray-500 text-[9px] uppercase">HP</p>
+                            </div>
+                            <div class="text-center">
+                                <p class="text-yellow-400 font-bold text-sm">300</p>
+                                <p class="text-gray-500 text-[9px] uppercase">KM/H</p>
+                            </div>
+                            <div class="text-center">
+                                <p class="text-yellow-400 font-bold text-sm">3.8s</p>
+                                <p class="text-gray-500 text-[9px] uppercase">0-100</p>
+                            </div>
+                        </div>
+
+                        <button
+                            onclick="openModal('Velora Sport', 'Convertible', '$229,500', '480', '300', '3.8s', '../images/model2.png', 'The Velora Sport combines open-air freedom with thrilling performance. With 480 horsepower and a 3.8 second 0-100 km/h time.')"
+                            class="w-full py-2.5 rounded-xl border border-yellow-400/30 text-sm font-medium hover:bg-yellow-400 hover:text-black transition-all duration-300 group-hover:border-yellow-400">
+                            View Details
+                            <i class="fa-solid fa-arrow-right ml-2 text-xs"></i>
+                        </button>
+                    </div>
+
+                </div>
+
+                <!-- Model Card 3 -->
+                <div
+                    class="model-card group bg-[#111111] rounded-2xl overflow-hidden border border-white/10 hover:border-yellow-400/40 transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_20px_60px_rgba(245,197,66,0.1)]">
+
+                    <div class="relative overflow-hidden h-52 md:h-64 bg-[#0a0a0a]">
+                        <img src="../images/M3.jpg" alt="Velora Sedan"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div
+                            class="absolute top-3 md:top-4 right-3 md:right-4 bg-yellow-400 text-black px-2.5 md:px-3.5 py-0.5 md:py-1 rounded-full text-[10px] md:text-xs font-semibold">
+                            $159,800
+                        </div>
+                    </div>
+
+                    <div class="p-4 md:p-6">
+                        <div class="flex justify-between items-start mb-1">
+                            <div>
+                                <h3
+                                    class="text-xl md:text-2xl font-bold text-white group-hover:text-yellow-400 transition-colors">
+                                    Velora Sedan
+                                </h3>
+                                <p class="text-gray-400 text-sm">Luxury Sedan</p>
+                            </div>
+                            <div class="flex items-center gap-0.5 text-yellow-400 text-xs">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-3 gap-3 py-4 border-t border-white/5 mt-4">
+                            <div class="text-center">
+                                <p class="text-yellow-400 font-bold text-sm">450</p>
+                                <p class="text-gray-500 text-[9px] uppercase">HP</p>
+                            </div>
+                            <div class="text-center">
+                                <p class="text-yellow-400 font-bold text-sm">280</p>
+                                <p class="text-gray-500 text-[9px] uppercase">KM/H</p>
+                            </div>
+                            <div class="text-center">
+                                <p class="text-yellow-400 font-bold text-sm">4.2s</p>
+                                <p class="text-gray-500 text-[9px] uppercase">0-100</p>
+                            </div>
+                        </div>
+
+                        <button
+                            onclick="openModal('Velora Sedan', 'Luxury Sedan', '$159,800', '450', '280', '4.2s', '../images/model3.png', 'The Velora Sedan offers the perfect balance of luxury and performance. With 450 horsepower and a refined interior.')"
+                            class="w-full py-2.5 rounded-xl border border-yellow-400/30 text-sm font-medium hover:bg-yellow-400 hover:text-black transition-all duration-300 group-hover:border-yellow-400">
+                            View Details
+                            <i class="fa-solid fa-arrow-right ml-2 text-xs"></i>
+                        </button>
+                    </div>
+
+                </div>
+
+                <!-- Model Card 4 - EV -->
+                <div
+                    class="model-card group bg-[#111111] rounded-2xl overflow-hidden border border-white/10 hover:border-yellow-400/40 transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_20px_60px_rgba(245,197,66,0.1)]">
+
+                    <div class="relative overflow-hidden h-52 md:h-64 bg-[#0a0a0a]">
+                        <img src="../images/M4.jpg" alt="Velora EV"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div
+                            class="absolute top-3 md:top-4 right-3 md:right-4 bg-yellow-400 text-black px-2.5 md:px-3.5 py-0.5 md:py-1 rounded-full text-[10px] md:text-xs font-semibold">
+                            $149,900
+                        </div>
+                        <div
+                            class="absolute top-3 md:top-4 left-3 md:left-4 bg-blue-500 text-white px-1.5 md:px-2.5 py-0.5 rounded-full text-[8px] md:text-[10px] font-semibold">
+                            Electric
+                        </div>
+                    </div>
+
+                    <div class="p-4 md:p-6">
+                        <div class="flex justify-between items-start mb-1">
+                            <div>
+                                <h3
+                                    class="text-xl md:text-2xl font-bold text-white group-hover:text-yellow-400 transition-colors">
+                                    Velora EV
+                                </h3>
+                                <p class="text-gray-400 text-sm">Electric Sedan</p>
+                            </div>
+                            <div class="flex items-center gap-0.5 text-yellow-400 text-xs">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-3 gap-3 py-4 border-t border-white/5 mt-4">
+                            <div class="text-center">
+                                <p class="text-yellow-400 font-bold text-sm">420</p>
+                                <p class="text-gray-500 text-[9px] uppercase">HP</p>
+                            </div>
+                            <div class="text-center">
+                                <p class="text-yellow-400 font-bold text-sm">250</p>
+                                <p class="text-gray-500 text-[9px] uppercase">KM/H</p>
+                            </div>
+                            <div class="text-center">
+                                <p class="text-yellow-400 font-bold text-sm">4.5s</p>
+                                <p class="text-gray-500 text-[9px] uppercase">0-100</p>
+                            </div>
+                        </div>
+
+                        <button
+                            onclick="openModal('Velora EV', 'Electric Sedan', '$149,900', '420', '250', '4.5s', '../images/Velora EV.png', 'The Velora EV combines sustainable luxury with breathtaking performance. With 420 horsepower and instant torque.')"
+                            class="w-full py-2.5 rounded-xl border border-yellow-400/30 text-sm font-medium hover:bg-yellow-400 hover:text-black transition-all duration-300 group-hover:border-yellow-400">
+                            View Details
+                            <i class="fa-solid fa-arrow-right ml-2 text-xs"></i>
+                        </button>
+                    </div>
+
+                </div>
+
+                <!-- Model Card 5 - Classic -->
+                <div
+                    class="model-card group bg-[#111111] rounded-2xl overflow-hidden border border-white/10 hover:border-yellow-400/40 transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_20px_60px_rgba(245,197,66,0.1)]">
+
+                    <div class="relative overflow-hidden h-52 md:h-64 bg-[#0a0a0a]">
+                        <img src="../images/M5.jpg" alt="Velora Classic"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div
+                            class="absolute top-3 md:top-4 right-3 md:right-4 bg-yellow-400 text-black px-2.5 md:px-3.5 py-0.5 md:py-1 rounded-full text-[10px] md:text-xs font-semibold">
+                            $89,900
+                        </div>
+                        <div
+                            class="absolute top-3 md:top-4 left-3 md:left-4 bg-yellow-600 text-white px-1.5 md:px-2.5 py-0.5 rounded-full text-[8px] md:text-[10px] font-semibold">
+                            Classic
+                        </div>
+                    </div>
+
+                    <div class="p-4 md:p-6">
+                        <div class="flex justify-between items-start mb-1">
+                            <div>
+                                <h3
+                                    class="text-xl md:text-2xl font-bold text-white group-hover:text-yellow-400 transition-colors">
+                                    Velora Classic
+                                </h3>
+                                <p class="text-gray-400 text-sm">Vintage Model</p>
+                            </div>
+                            <div class="flex items-center gap-0.5 text-yellow-400 text-xs">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-3 gap-3 py-4 border-t border-white/5 mt-4">
+                            <div class="text-center">
+                                <p class="text-yellow-400 font-bold text-sm">350</p>
+                                <p class="text-gray-500 text-[9px] uppercase">HP</p>
+                            </div>
+                            <div class="text-center">
+                                <p class="text-yellow-400 font-bold text-sm">220</p>
+                                <p class="text-gray-500 text-[9px] uppercase">KM/H</p>
+                            </div>
+                            <div class="text-center">
+                                <p class="text-yellow-400 font-bold text-sm">5.8s</p>
+                                <p class="text-gray-500 text-[9px] uppercase">0-100</p>
+                            </div>
+                        </div>
+
+                        <button
+                            onclick="openModal('Velora Classic', 'Vintage Model', '$89,900', '350', '220', '5.8s', '../images/Velora Classic.png', 'The Velora Classic is a timeless masterpiece. With its elegant design and vintage charm, it represents the golden era of automotive excellence.')"
+                            class="w-full py-2.5 rounded-xl border border-yellow-400/30 text-sm font-medium hover:bg-yellow-400 hover:text-black transition-all duration-300 group-hover:border-yellow-400">
+                            View Details
+                            <i class="fa-solid fa-arrow-right ml-2 text-xs"></i>
+                        </button>
+                    </div>
+
+                </div>
+
+                <!-- Model Card 6 - SUV -->
+                <div
+                    class="model-card group bg-[#111111] rounded-2xl overflow-hidden border border-white/10 hover:border-yellow-400/40 transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_20px_60px_rgba(245,197,66,0.1)]">
+
+                    <div class="relative overflow-hidden h-52 md:h-64 bg-[#0a0a0a]">
+                        <img src="../images/M6.jpg" alt="Velora SUV"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div
+                            class="absolute top-3 md:top-4 right-3 md:right-4 bg-yellow-400 text-black px-2.5 md:px-3.5 py-0.5 md:py-1 rounded-full text-[10px] md:text-xs font-semibold">
+                            $199,900
+                        </div>
+                    </div>
+
+                    <div class="p-4 md:p-6">
+                        <div class="flex justify-between items-start mb-1">
+                            <div>
+                                <h3
+                                    class="text-xl md:text-2xl font-bold text-white group-hover:text-yellow-400 transition-colors">
+                                    Velora SUV
+                                </h3>
+                                <p class="text-gray-400 text-sm">Luxury SUV</p>
+                            </div>
+                            <div class="flex items-center gap-0.5 text-yellow-400 text-xs">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-3 gap-3 py-4 border-t border-white/5 mt-4">
+                            <div class="text-center">
+                                <p class="text-yellow-400 font-bold text-sm">500</p>
+                                <p class="text-gray-500 text-[9px] uppercase">HP</p>
+                            </div>
+                            <div class="text-center">
+                                <p class="text-yellow-400 font-bold text-sm">280</p>
+                                <p class="text-gray-500 text-[9px] uppercase">KM/H</p>
+                            </div>
+                            <div class="text-center">
+                                <p class="text-yellow-400 font-bold text-sm">4.0s</p>
+                                <p class="text-gray-500 text-[9px] uppercase">0-100</p>
+                            </div>
+                        </div>
+
+                        <button
+                            onclick="openModal('Velora SUV', 'Luxury SUV', '$199,900', '500', '280', '4.0s', '../images/Velora SUV.png', 'The Velora SUV combines luxury and capability. With 500 horsepower and a spacious, refined interior, it\'s perfect for both city driving and off-road adventures.')"
+                            class="w-full py-2.5 rounded-xl border border-yellow-400/30 text-sm font-medium hover:bg-yellow-400 hover:text-black transition-all duration-300 group-hover:border-yellow-400">
+                            View Details
+                            <i class="fa-solid fa-arrow-right ml-2 text-xs"></i>
+                        </button>
+                    </div>
+
+                </div>
+
+                <!-- ===================== LOAD MORE MODELS (Hidden initially) ===================== -->
+
+                <!-- Model Card 7 - Velora Coupe -->
+                <div
+                    class="model-card hidden group bg-[#111111] rounded-2xl overflow-hidden border border-white/10 hover:border-yellow-400/40 transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_20px_60px_rgba(245,197,66,0.1)]">
+
+                    <div class="relative overflow-hidden h-52 md:h-64 bg-[#0a0a0a]">
+                        <img src="../images/M7.jpg" alt="Velora Coupe"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div
+                            class="absolute top-3 md:top-4 right-3 md:right-4 bg-yellow-400 text-black px-2.5 md:px-3.5 py-0.5 md:py-1 rounded-full text-[10px] md:text-xs font-semibold">
+                            $209,900
+                        </div>
+                        <div
+                            class="absolute top-3 md:top-4 left-3 md:left-4 bg-purple-500 text-white px-1.5 md:px-2.5 py-0.5 rounded-full text-[8px] md:text-[10px] font-semibold">
+                            Limited
+                        </div>
+                    </div>
+
+                    <div class="p-4 md:p-6">
+                        <div class="flex justify-between items-start mb-1">
+                            <div>
+                                <h3
+                                    class="text-xl md:text-2xl font-bold text-white group-hover:text-yellow-400 transition-colors">
+                                    Velora Coupe
+                                </h3>
+                                <p class="text-gray-400 text-sm">Luxury Coupe</p>
+                            </div>
+                            <div class="flex items-center gap-0.5 text-yellow-400 text-xs">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-3 gap-3 py-4 border-t border-white/5 mt-4">
+                            <div class="text-center">
+                                <p class="text-yellow-400 font-bold text-sm">540</p>
+                                <p class="text-gray-500 text-[9px] uppercase">HP</p>
+                            </div>
+                            <div class="text-center">
+                                <p class="text-yellow-400 font-bold text-sm">330</p>
+                                <p class="text-gray-500 text-[9px] uppercase">KM/H</p>
+                            </div>
+                            <div class="text-center">
+                                <p class="text-yellow-400 font-bold text-sm">3.0s</p>
+                                <p class="text-gray-500 text-[9px] uppercase">0-100</p>
+                            </div>
+                        </div>
+
+                        <button
+                            onclick="openModal('Velora Coupe', 'Luxury Coupe', '$209,900', '540', '330', '3.0s', '../images/model1.png', 'The Velora Coupe is a masterpiece of design and engineering. With 540 horsepower and a stunning profile, it turns heads everywhere.')"
+                            class="w-full py-2.5 rounded-xl border border-yellow-400/30 text-sm font-medium hover:bg-yellow-400 hover:text-black transition-all duration-300 group-hover:border-yellow-400">
+                            View Details
+                            <i class="fa-solid fa-arrow-right ml-2 text-xs"></i>
+                        </button>
+                    </div>
+
+                </div>
+
+                <!-- Model Card 8 - Velora Roadster -->
+                <div
+                    class="model-card hidden group bg-[#111111] rounded-2xl overflow-hidden border border-white/10 hover:border-yellow-400/40 transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_20px_60px_rgba(245,197,66,0.1)]">
+
+                    <div class="relative overflow-hidden h-52 md:h-64 bg-[#0a0a0a]">
+                        <img src="../images/M8.jpg" alt="Velora Roadster"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div
+                            class="absolute top-3 md:top-4 right-3 md:right-4 bg-yellow-400 text-black px-2.5 md:px-3.5 py-0.5 md:py-1 rounded-full text-[10px] md:text-xs font-semibold">
+                            $249,900
+                        </div>
+                    </div>
+
+                    <div class="p-4 md:p-6">
+                        <div class="flex justify-between items-start mb-1">
+                            <div>
+                                <h3
+                                    class="text-xl md:text-2xl font-bold text-white group-hover:text-yellow-400 transition-colors">
+                                    Velora Roadster
+                                </h3>
+                                <p class="text-gray-400 text-sm">Roadster</p>
+                            </div>
+                            <div class="flex items-center gap-0.5 text-yellow-400 text-xs">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-3 gap-3 py-4 border-t border-white/5 mt-4">
+                            <div class="text-center">
+                                <p class="text-yellow-400 font-bold text-sm">560</p>
+                                <p class="text-gray-500 text-[9px] uppercase">HP</p>
+                            </div>
+                            <div class="text-center">
+                                <p class="text-yellow-400 font-bold text-sm">340</p>
+                                <p class="text-gray-500 text-[9px] uppercase">KM/H</p>
+                            </div>
+                            <div class="text-center">
+                                <p class="text-yellow-400 font-bold text-sm">2.9s</p>
+                                <p class="text-gray-500 text-[9px] uppercase">0-100</p>
+                            </div>
+                        </div>
+
+                        <button
+                            onclick="openModal('Velora Roadster', 'Roadster', '$249,900', '560', '340', '2.9s', '../images/model2.png', 'The Velora Roadster is the ultimate open-top driving experience. With 560 horsepower and a 2.9 second 0-100 km/h time, it delivers pure adrenaline.')"
+                            class="w-full py-2.5 rounded-xl border border-yellow-400/30 text-sm font-medium hover:bg-yellow-400 hover:text-black transition-all duration-300 group-hover:border-yellow-400">
+                            View Details
+                            <i class="fa-solid fa-arrow-right ml-2 text-xs"></i>
+                        </button>
+                    </div>
+
+                </div>
+
+                <!-- Model Card 9 - Velora Grand Tourer -->
+                <div
+                    class="model-card hidden group bg-[#111111] rounded-2xl overflow-hidden border border-white/10 hover:border-yellow-400/40 transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_20px_60px_rgba(245,197,66,0.1)]">
+
+                    <div class="relative overflow-hidden h-52 md:h-64 bg-[#0a0a0a]">
+                        <img src="../images/M9.jpg" alt="Velora Grand Tourer"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div
+                            class="absolute top-3 md:top-4 right-3 md:right-4 bg-yellow-400 text-black px-2.5 md:px-3.5 py-0.5 md:py-1 rounded-full text-[10px] md:text-xs font-semibold">
+                            $279,900
+                        </div>
+                        <div
+                            class="absolute top-3 md:top-4 left-3 md:left-4 bg-amber-500 text-white px-1.5 md:px-2.5 py-0.5 rounded-full text-[8px] md:text-[10px] font-semibold">
+                            GT
+                        </div>
+                    </div>
+
+                    <div class="p-4 md:p-6">
+                        <div class="flex justify-between items-start mb-1">
+                            <div>
+                                <h3
+                                    class="text-xl md:text-2xl font-bold text-white group-hover:text-yellow-400 transition-colors">
+                                    Velora Grand Tourer
+                                </h3>
+                                <p class="text-gray-400 text-sm">Grand Tourer</p>
+                            </div>
+                            <div class="flex items-center gap-0.5 text-yellow-400 text-xs">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-3 gap-3 py-4 border-t border-white/5 mt-4">
+                            <div class="text-center">
+                                <p class="text-yellow-400 font-bold text-sm">600</p>
+                                <p class="text-gray-500 text-[9px] uppercase">HP</p>
+                            </div>
+                            <div class="text-center">
+                                <p class="text-yellow-400 font-bold text-sm">350</p>
+                                <p class="text-gray-500 text-[9px] uppercase">KM/H</p>
+                            </div>
+                            <div class="text-center">
+                                <p class="text-yellow-400 font-bold text-sm">2.7s</p>
+                                <p class="text-gray-500 text-[9px] uppercase">0-100</p>
+                            </div>
+                        </div>
+
+                        <button
+                            onclick="openModal('Velora Grand Tourer', 'Grand Tourer', '$279,900', '600', '350', '2.7s', '../images/model3.png', 'The Velora Grand Tourer is the pinnacle of luxury performance. With 600 horsepower and a 2.7 second 0-100 km/h time, it redefines grand touring.')"
+                            class="w-full py-2.5 rounded-xl border border-yellow-400/30 text-sm font-medium hover:bg-yellow-400 hover:text-black transition-all duration-300 group-hover:border-yellow-400">
+                            View Details
+                            <i class="fa-solid fa-arrow-right ml-2 text-xs"></i>
+                        </button>
+                    </div>
+
+                </div>
+
+                <!-- Model Card 10 - Velora SUV Hybrid -->
+                <div
+                    class="model-card hidden group bg-[#111111] rounded-2xl overflow-hidden border border-white/10 hover:border-yellow-400/40 transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_20px_60px_rgba(245,197,66,0.1)]">
+
+                    <div class="relative overflow-hidden h-52 md:h-64 bg-[#0a0a0a]">
+                        <img src="../images/M10.jpg" alt="Velora SUV Hybrid"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div
+                            class="absolute top-3 md:top-4 right-3 md:right-4 bg-yellow-400 text-black px-2.5 md:px-3.5 py-0.5 md:py-1 rounded-full text-[10px] md:text-xs font-semibold">
+                            $169,900
+                        </div>
+                        <div
+                            class="absolute top-3 md:top-4 left-3 md:left-4 bg-emerald-500 text-white px-1.5 md:px-2.5 py-0.5 rounded-full text-[8px] md:text-[10px] font-semibold">
+                            Hybrid
+                        </div>
+                    </div>
+
+                    <div class="p-4 md:p-6">
+                        <div class="flex justify-between items-start mb-1">
+                            <div>
+                                <h3
+                                    class="text-xl md:text-2xl font-bold text-white group-hover:text-yellow-400 transition-colors">
+                                    Velora SUV Hybrid
+                                </h3>
+                                <p class="text-gray-400 text-sm">Hybrid SUV</p>
+                            </div>
+                            <div class="flex items-center gap-0.5 text-yellow-400 text-xs">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-3 gap-3 py-4 border-t border-white/5 mt-4">
+                            <div class="text-center">
+                                <p class="text-yellow-400 font-bold text-sm">460</p>
+                                <p class="text-gray-500 text-[9px] uppercase">HP</p>
+                            </div>
+                            <div class="text-center">
+                                <p class="text-yellow-400 font-bold text-sm">270</p>
+                                <p class="text-gray-500 text-[9px] uppercase">KM/H</p>
+                            </div>
+                            <div class="text-center">
+                                <p class="text-yellow-400 font-bold text-sm">4.3s</p>
+                                <p class="text-gray-500 text-[9px] uppercase">0-100</p>
+                            </div>
+                        </div>
+
+                        <button
+                            onclick="openModal('Velora SUV Hybrid', 'Hybrid SUV', '$169,900', '460', '270', '4.3s', '../images/Velora SUV.png', 'The Velora SUV Hybrid combines eco-friendly technology with luxury performance. With 460 horsepower and exceptional fuel efficiency.')"
+                            class="w-full py-2.5 rounded-xl border border-yellow-400/30 text-sm font-medium hover:bg-yellow-400 hover:text-black transition-all duration-300 group-hover:border-yellow-400">
+                            View Details
+                            <i class="fa-solid fa-arrow-right ml-2 text-xs"></i>
+                        </button>
+                    </div>
+
+                </div>
+
+                <!-- Model Card 11 - Velora Sedan Sport -->
+                <div
+                    class="model-card hidden group bg-[#111111] rounded-2xl overflow-hidden border border-white/10 hover:border-yellow-400/40 transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_20px_60px_rgba(245,197,66,0.1)]">
+
+                    <div class="relative overflow-hidden h-52 md:h-64 bg-[#0a0a0a]">
+                        <img src="../images/M11.jpg" alt="Velora Sedan Sport"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div
+                            class="absolute top-3 md:top-4 right-3 md:right-4 bg-yellow-400 text-black px-2.5 md:px-3.5 py-0.5 md:py-1 rounded-full text-[10px] md:text-xs font-semibold">
+                            $139,900
+                        </div>
+                    </div>
+
+                    <div class="p-4 md:p-6">
+                        <div class="flex justify-between items-start mb-1">
+                            <div>
+                                <h3
+                                    class="text-xl md:text-2xl font-bold text-white group-hover:text-yellow-400 transition-colors">
+                                    Velora Sedan Sport
+                                </h3>
+                                <p class="text-gray-400 text-sm">Sport Sedan</p>
+                            </div>
+                            <div class="flex items-center gap-0.5 text-yellow-400 text-xs">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-3 gap-3 py-4 border-t border-white/5 mt-4">
+                            <div class="text-center">
+                                <p class="text-yellow-400 font-bold text-sm">490</p>
+                                <p class="text-gray-500 text-[9px] uppercase">HP</p>
+                            </div>
+                            <div class="text-center">
+                                <p class="text-yellow-400 font-bold text-sm">290</p>
+                                <p class="text-gray-500 text-[9px] uppercase">KM/H</p>
+                            </div>
+                            <div class="text-center">
+                                <p class="text-yellow-400 font-bold text-sm">3.9s</p>
+                                <p class="text-gray-500 text-[9px] uppercase">0-100</p>
+                            </div>
+                        </div>
+
+                        <button
+                            onclick="openModal('Velora Sedan Sport', 'Sport Sedan', '$139,900', '490', '290', '3.9s', '../images/model3.png', 'The Velora Sedan Sport offers sporty performance with everyday practicality. With 490 horsepower and a 3.9 second 0-100 km/h time.')"
+                            class="w-full py-2.5 rounded-xl border border-yellow-400/30 text-sm font-medium hover:bg-yellow-400 hover:text-black transition-all duration-300 group-hover:border-yellow-400">
+                            View Details
+                            <i class="fa-solid fa-arrow-right ml-2 text-xs"></i>
+                        </button>
+                    </div>
+
+                </div>
+
+                <!-- Model Card 12 - Velora Electric SUV -->
+                <div
+                    class="model-card hidden group bg-[#111111] rounded-2xl overflow-hidden border border-white/10 hover:border-yellow-400/40 transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_20px_60px_rgba(245,197,66,0.1)]">
+
+                    <div class="relative overflow-hidden h-52 md:h-64 bg-[#0a0a0a]">
+                        <img src="../images/M12.jpg" alt="Velora Electric SUV"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div
+                            class="absolute top-3 md:top-4 right-3 md:right-4 bg-yellow-400 text-black px-2.5 md:px-3.5 py-0.5 md:py-1 rounded-full text-[10px] md:text-xs font-semibold">
+                            $189,900
+                        </div>
+                        <div
+                            class="absolute top-3 md:top-4 left-3 md:left-4 bg-blue-500 text-white px-1.5 md:px-2.5 py-0.5 rounded-full text-[8px] md:text-[10px] font-semibold">
+                            Electric
+                        </div>
+                    </div>
+
+                    <div class="p-4 md:p-6">
+                        <div class="flex justify-between items-start mb-1">
+                            <div>
+                                <h3
+                                    class="text-xl md:text-2xl font-bold text-white group-hover:text-yellow-400 transition-colors">
+                                    Velora Electric SUV
+                                </h3>
+                                <p class="text-gray-400 text-sm">Electric SUV</p>
+                            </div>
+                            <div class="flex items-center gap-0.5 text-yellow-400 text-xs">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-3 gap-3 py-4 border-t border-white/5 mt-4">
+                            <div class="text-center">
+                                <p class="text-yellow-400 font-bold text-sm">520</p>
+                                <p class="text-gray-500 text-[9px] uppercase">HP</p>
+                            </div>
+                            <div class="text-center">
+                                <p class="text-yellow-400 font-bold text-sm">260</p>
+                                <p class="text-gray-500 text-[9px] uppercase">KM/H</p>
+                            </div>
+                            <div class="text-center">
+                                <p class="text-yellow-400 font-bold text-sm">4.1s</p>
+                                <p class="text-gray-500 text-[9px] uppercase">0-100</p>
+                            </div>
+                        </div>
+
+                        <button
+                            onclick="openModal('Velora Electric SUV', 'Electric SUV', '$189,900', '520', '260', '4.1s', '../images/Velora SUV.png', 'The Velora Electric SUV offers zero-emissions luxury with 520 horsepower and a 4.1 second 0-100 km/h time. The future of sustainable driving.')"
+                            class="w-full py-2.5 rounded-xl border border-yellow-400/30 text-sm font-medium hover:bg-yellow-400 hover:text-black transition-all duration-300 group-hover:border-yellow-400">
+                            View Details
+                            <i class="fa-solid fa-arrow-right ml-2 text-xs"></i>
+                        </button>
+                    </div>
+
+                </div>
+
+                <!-- Model Card 13 - Velora Supercar -->
+                <div
+                    class="model-card hidden group bg-[#111111] rounded-2xl overflow-hidden border border-white/10 hover:border-yellow-400/40 transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_20px_60px_rgba(245,197,66,0.1)]">
+
+                    <div class="relative overflow-hidden h-52 md:h-64 bg-[#0a0a0a]">
+                        <img src="../images/M13.jpg" alt="Velora Supercar"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div
+                            class="absolute top-3 md:top-4 right-3 md:right-4 bg-yellow-400 text-black px-2.5 md:px-3.5 py-0.5 md:py-1 rounded-full text-[10px] md:text-xs font-semibold">
+                            $399,900
+                        </div>
+                        <div
+                            class="absolute top-3 md:top-4 left-3 md:left-4 bg-red-500 text-white px-1.5 md:px-2.5 py-0.5 rounded-full text-[8px] md:text-[10px] font-semibold">
+                            Supercar
+                        </div>
+                    </div>
+
+                    <div class="p-4 md:p-6">
+                        <div class="flex justify-between items-start mb-1">
+                            <div>
+                                <h3
+                                    class="text-xl md:text-2xl font-bold text-white group-hover:text-yellow-400 transition-colors">
+                                    Velora Supercar
+                                </h3>
+                                <p class="text-gray-400 text-sm">Supercar</p>
+                            </div>
+                            <div class="flex items-center gap-0.5 text-yellow-400 text-xs">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-3 gap-3 py-4 border-t border-white/5 mt-4">
+                            <div class="text-center">
+                                <p class="text-yellow-400 font-bold text-sm">750</p>
+                                <p class="text-gray-500 text-[9px] uppercase">HP</p>
+                            </div>
+                            <div class="text-center">
+                                <p class="text-yellow-400 font-bold text-sm">380</p>
+                                <p class="text-gray-500 text-[9px] uppercase">KM/H</p>
+                            </div>
+                            <div class="text-center">
+                                <p class="text-yellow-400 font-bold text-sm">2.3s</p>
+                                <p class="text-gray-500 text-[9px] uppercase">0-100</p>
+                            </div>
+                        </div>
+
+                        <button
+                            onclick="openModal('Velora Supercar', 'Supercar', '$399,900', '750', '380', '2.3s', '../images/model1.png', 'The Velora Supercar is the ultimate expression of performance. With 750 horsepower and a 2.3 second 0-100 km/h time, it\'s a true hypercar.')"
+                            class="w-full py-2.5 rounded-xl border border-yellow-400/30 text-sm font-medium hover:bg-yellow-400 hover:text-black transition-all duration-300 group-hover:border-yellow-400">
+                            View Details
+                            <i class="fa-solid fa-arrow-right ml-2 text-xs"></i>
+                        </button>
+                    </div>
+
+                </div>
+
+                <!-- Model Card 14 - Velora Luxury Van -->
+                <div
+                    class="model-card hidden group bg-[#111111] rounded-2xl overflow-hidden border border-white/10 hover:border-yellow-400/40 transition-all duration-500 hover:-translate-y-2 hover:shadow-[0_20px_60px_rgba(245,197,66,0.1)]">
+
+                    <div class="relative overflow-hidden h-52 md:h-64 bg-[#0a0a0a]">
+                        <img src="../images/M14.jpg" alt="Velora Luxury Van"
+                            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110">
+                        <div
+                            class="absolute top-3 md:top-4 right-3 md:right-4 bg-yellow-400 text-black px-2.5 md:px-3.5 py-0.5 md:py-1 rounded-full text-[10px] md:text-xs font-semibold">
+                            $129,900
+                        </div>
+                    </div>
+
+                    <div class="p-4 md:p-6">
+                        <div class="flex justify-between items-start mb-1">
+                            <div>
+                                <h3
+                                    class="text-xl md:text-2xl font-bold text-white group-hover:text-yellow-400 transition-colors">
+                                    Velora Luxury Van
+                                </h3>
+                                <p class="text-gray-400 text-sm">Luxury Van</p>
+                            </div>
+                            <div class="flex items-center gap-0.5 text-yellow-400 text-xs">
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-solid fa-star"></i>
+                                <i class="fa-regular fa-star"></i>
+                            </div>
+                        </div>
+
+                        <div class="grid grid-cols-3 gap-3 py-4 border-t border-white/5 mt-4">
+                            <div class="text-center">
+                                <p class="text-yellow-400 font-bold text-sm">380</p>
+                                <p class="text-gray-500 text-[9px] uppercase">HP</p>
+                            </div>
+                            <div class="text-center">
+                                <p class="text-yellow-400 font-bold text-sm">210</p>
+                                <p class="text-gray-500 text-[9px] uppercase">KM/H</p>
+                            </div>
+                            <div class="text-center">
+                                <p class="text-yellow-400 font-bold text-sm">6.5s</p>
+                                <p class="text-gray-500 text-[9px] uppercase">0-100</p>
+                            </div>
+                        </div>
+
+                        <button
+                            onclick="openModal('Velora Luxury Van', 'Luxury Van', '$129,900', '380', '210', '6.5s', '../images/Velora SUV.png', 'The Velora Luxury Van redefines group travel. With 380 horsepower and a spacious, luxurious interior, it\'s perfect for family or executive transport.')"
+                            class="w-full py-2.5 rounded-xl border border-yellow-400/30 text-sm font-medium hover:bg-yellow-400 hover:text-black transition-all duration-300 group-hover:border-yellow-400">
+                            View Details
+                            <i class="fa-solid fa-arrow-right ml-2 text-xs"></i>
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- View More Button -->
+            <div class="text-center mt-10 md:mt-14">
+                <button id="loadMoreBtn"
+                    class="group inline-flex items-center gap-2 border border-yellow-400/30 hover:border-yellow-400 text-white px-6 md:px-8 py-3 md:py-4 rounded-full transition-all duration-300 hover:bg-yellow-400 hover:text-black text-sm md:text-base font-medium">
+                    <span id="loadMoreText">Load More Models</span>
+                    <span id="loadMoreIcon"
+                        class="w-7 h-7 md:w-8 md:h-8 rounded-full bg-yellow-400 text-black flex items-center justify-center group-hover:bg-black group-hover:text-white transition-colors">
+                        <i class="fa-solid fa-arrow-right text-[10px] md:text-xs"></i>
+                    </span>
+                </button>
+                <p id="loadMoreStatus" class="text-gray-500 text-xs mt-3 hidden">All models loaded! 🎉</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= CAR DETAILS MODAL ================= -->
+
+    <div id="carModal"
+        class="fixed inset-0 z-[999] flex items-center justify-center bg-black/80 backdrop-blur-sm hidden">
+
+        <div
+            class="bg-[#111111] rounded-3xl max-w-4xl w-full mx-4 overflow-hidden border border-yellow-400/30 shadow-[0_0_60px_rgba(245,197,66,0.15)] relative">
+
+            <button onclick="closeModal()"
+                class="absolute top-5 right-5 z-10 text-white/60 hover:text-white hover:rotate-90 transition-all duration-300 text-3xl">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <div class="grid grid-cols-1 md:grid-cols-2">
+
+                <div class="bg-[#0a0a0a] p-8 flex items-center justify-center min-h-[300px] md:min-h-[400px]">
+                    <img id="modalImage" src="" alt="Car"
+                        class="w-full h-full object-contain max-h-[300px] md:max-h-[400px]">
+                </div>
+
+                <div class="p-6 md:p-8">
+
+                    <div class="flex items-center gap-3 mb-4">
+                        <span class="text-[10px] uppercase tracking-[4px] text-yellow-400 font-medium">Featured
+                            Model</span>
+                        <span class="w-10 h-[2px] bg-yellow-400"></span>
+                    </div>
+
+                    <h2 id="modalName" class="text-3xl md:text-4xl font-bold text-white mb-2">Velora GT</h2>
+                    <p id="modalType" class="text-gray-400 text-sm mb-4">Sports Coupe</p>
+
+                    <div class="flex items-center gap-3 mb-6">
+                        <span class="text-yellow-400 text-2xl font-bold" id="modalPrice">$189,900</span>
+                    </div>
+
+                    <div class="border-t border-white/5 mb-6"></div>
+
+                    <div class="grid grid-cols-3 gap-4 mb-6">
+                        <div class="text-center p-3 rounded-xl bg-white/5 border border-white/5">
+                            <p class="text-yellow-400 font-bold text-lg" id="modalHp">510</p>
+                            <p class="text-gray-500 text-[10px] uppercase">Horsepower</p>
+                        </div>
+                        <div class="text-center p-3 rounded-xl bg-white/5 border border-white/5">
+                            <p class="text-yellow-400 font-bold text-lg" id="modalSpeed">320</p>
+                            <p class="text-gray-500 text-[10px] uppercase">KM/H</p>
+                        </div>
+                        <div class="text-center p-3 rounded-xl bg-white/5 border border-white/5">
+                            <p class="text-yellow-400 font-bold text-lg" id="modalAccel">3.2s</p>
+                            <p class="text-gray-500 text-[10px] uppercase">0-100 KM/H</p>
+                        </div>
+                    </div>
+
+                    <div class="border-t border-white/5 mb-6"></div>
+
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6" id="modalDescription">
+                        Experience the pinnacle of automotive engineering with this masterpiece. Featuring a powerful
+                        engine, cutting-edge technology, and handcrafted luxury that sets new standards.
+                    </p>
+
+                    <div class="flex flex-col sm:flex-row gap-3">
+                        <button
+                            class="flex-1 bg-yellow-400 text-black font-semibold px-6 py-3 rounded-full hover:bg-yellow-500 transition duration-300 text-sm flex items-center justify-center gap-2">
+                            Book Test Drive
+                            <i class="fa-solid fa-arrow-right text-xs"></i>
+                        </button>
+                        <button
+                            class="flex-1 border border-white/20 text-white font-semibold px-6 py-3 rounded-full hover:border-yellow-400 hover:text-yellow-400 transition duration-300 text-sm flex items-center justify-center gap-2">
+                            View Gallery
+                            <i class="fa-solid fa-images text-xs"></i>
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="bg-[#0a0a0a] border-t border-white/5 py-8 md:py-12 px-4 md:px-8">
+
+        <div class="max-w-[1600px] mx-auto">
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-10">
+
+                <div>
+                    <div class="flex items-center mb-3">
+                        <img src="../images/logo.png" alt="Velora Logo" class="w-10 h-10 object-contain">
+                        <h2 class="text-xl font-bold ml-2">Velora</h2>
+                    </div>
+                    <p class="text-gray-400 text-sm leading-relaxed">
+                        Experience the pinnacle of automotive luxury and performance. Handcrafted excellence for those
+                        who demand the extraordinary.
+                    </p>
+                    <div class="flex items-center gap-3 mt-4">
+                        <a href="#"
+                            class="w-9 h-9 rounded-full bg-white/5 hover:bg-yellow-400 hover:text-black flex items-center justify-center transition duration-300">
+                            <i class="fa-brands fa-facebook-f text-sm"></i>
+                        </a>
+                        <a href="#"
+                            class="w-9 h-9 rounded-full bg-white/5 hover:bg-yellow-400 hover:text-black flex items-center justify-center transition duration-300">
+                            <i class="fa-brands fa-twitter text-sm"></i>
+                        </a>
+                        <a href="#"
+                            class="w-9 h-9 rounded-full bg-white/5 hover:bg-yellow-400 hover:text-black flex items-center justify-center transition duration-300">
+                            <i class="fa-brands fa-instagram text-sm"></i>
+                        </a>
+                        <a href="#"
+                            class="w-9 h-9 rounded-full bg-white/5 hover:bg-yellow-400 hover:text-black flex items-center justify-center transition duration-300">
+                            <i class="fa-brands fa-youtube text-sm"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-white font-bold text-base mb-3">Quick Links</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="index.html"
+                                class="text-gray-400 hover:text-yellow-400 transition duration-300">Home</a></li>
+                        <li><a href="models.html"
+                                class="text-gray-400 hover:text-yellow-400 transition duration-300">Models</a></li>
+                        <li><a href="about.html"
+                                class="text-gray-400 hover:text-yellow-400 transition duration-300">About Us</a></li>
+                        <li><a href="services.html"
+                                class="text-gray-400 hover:text-yellow-400 transition duration-300">Services</a></li>
+                        <li><a href="gallery.html"
+                                class="text-gray-400 hover:text-yellow-400 transition duration-300">Gallery</a></li>
+                        <li><a href="contact.html"
+                                class="text-gray-400 hover:text-yellow-400 transition duration-300">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-white font-bold text-base mb-3">Support</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="#" class="text-gray-400 hover:text-yellow-400 transition duration-300">FAQ</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-yellow-400 transition duration-300">Privacy
+                                Policy</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-yellow-400 transition duration-300">Terms of
+                                Service</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-yellow-400 transition duration-300">Cookie
+                                Policy</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-yellow-400 transition duration-300">Sitemap</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-white font-bold text-base mb-3">Newsletter</h3>
+                    <p class="text-gray-400 text-sm mb-3">
+                        Subscribe to get updates on new models and exclusive offers.
+                    </p>
+                    <form class="flex flex-col sm:flex-row gap-2">
+                        <input type="email" placeholder="Your email"
+                            class="flex-1 px-3 py-2.5 rounded-xl bg-white/5 border border-white/10 text-white placeholder-gray-500 focus:outline-none focus:border-yellow-400 transition text-sm">
+                        <button type="submit"
+                            class="px-5 py-2.5 rounded-xl bg-yellow-400 text-black font-semibold hover:bg-yellow-500 transition duration-300 text-sm whitespace-nowrap">
+                            Subscribe
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+
+            <div
+                class="mt-10 pt-6 border-t border-white/5 flex flex-col md:flex-row items-center justify-between gap-3">
+                <p class="text-gray-500 text-sm">
+                    &copy; 2025 Velora. All rights reserved.
+                </p>
+                <div class="flex items-center gap-5 text-sm text-gray-500">
+                    <a href="#" class="hover:text-yellow-400 transition">Privacy Policy</a>
+                    <a href="#" class="hover:text-yellow-400 transition">Terms of Service</a>
+                    <a href="#" class="hover:text-yellow-400 transition">Cookies</a>
+                </div>
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+    <!-- ================= LOAD MORE MODELS SCRIPT ================= -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function () {
+
+            const loadMoreBtn = document.getElementById('loadMoreBtn');
+            const loadMoreText = document.getElementById('loadMoreText');
+            const loadMoreIcon = document.getElementById('loadMoreIcon');
+            const loadMoreStatus = document.getElementById('loadMoreStatus');
+            const hiddenCards = document.querySelectorAll('.model-card.hidden');
+
+            let currentIndex = 0;
+            const batchSize = 8; // Load 8 models at a time
+            let totalLoaded = 6; // Initially 6 are visible
+
+            loadMoreBtn.addEventListener('click', function () {
+
+                // Get the next batch of hidden cards
+                const hiddenArray = Array.from(hiddenCards);
+                const nextBatch = hiddenArray.slice(currentIndex, currentIndex + batchSize);
+
+                if (nextBatch.length === 0) {
+                    // No more cards to load
+                    loadMoreText.textContent = 'All Models Loaded';
+                    loadMoreIcon.innerHTML = '<i class="fa-solid fa-check text-[10px] md:text-xs"></i>';
+                    loadMoreStatus.classList.remove('hidden');
+                    loadMoreBtn.classList.add('opacity-50', 'cursor-not-allowed');
+                    loadMoreBtn.disabled = true;
+                    return;
+                }
+
+                // Show the next batch with animation
+                nextBatch.forEach((card, index) => {
+                    setTimeout(() => {
+                        card.classList.remove('hidden');
+                        card.style.animation = 'fadeInUp 0.5s ease-out forwards';
+                        // Add a small delay between each card in the batch
+                    }, index * 100);
+                });
+
+                // Update counters
+                currentIndex += batchSize;
+                totalLoaded += nextBatch.length;
+
+                // Update button text with count
+                const remaining = hiddenArray.length - currentIndex;
+                if (remaining > 0) {
+                    loadMoreText.textContent = `Load More Models (${remaining} remaining)`;
+                } else {
+                    loadMoreText.textContent = 'All Models Loaded';
+                    loadMoreIcon.innerHTML = '<i class="fa-solid fa-check text-[10px] md:text-xs"></i>';
+                    loadMoreStatus.classList.remove('hidden');
+                    loadMoreBtn.classList.add('opacity-50', 'cursor-not-allowed');
+                    loadMoreBtn.disabled = true;
+                }
+            });
+
+            // Add CSS animation
+            const style = document.createElement('style');
+            style.textContent = `
+                @keyframes fadeInUp {
+                    from {
+                        opacity: 0;
+                        transform: translateY(30px);
+                    }
+                    to {
+                        opacity: 1;
+                        transform: translateY(0);
+                    }
+                }
+                .model-card {
+                    animation: fadeInUp 0.5s ease-out forwards;
+                }
+            `;
+            document.head.appendChild(style);
+
+        });
+    </script>
+
+</body>
+
+</html>

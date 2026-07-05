@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <title>Velora | About</title>
+
+</head>
+
+<body class="bg-[#050505] text-white font-[Outfit] overflow-x-hidden">
+
+    <!-- ================= NAVBAR ================= -->
+
+<header class="fixed top-0 left-0 w-full z-50 bg-black/30 backdrop-blur-xl border-b border-white/10">
+    <nav class="max-w-[1600px] mx-auto flex items-center justify-between px-3 sm:px-4 md:px-6 lg:px-8 py-1.5 sm:py-2 md:py-3">
+        
+        <!-- Logo -->
+        <div class="flex items-center">
+            <img src="../images/logo.png" alt="Velora Logo" class="w-6 h-6 sm:w-8 sm:h-8 md:w-10 md:h-10 lg:w-14 lg:h-14 object-contain">
+            <h1 class="-ml-1 md:-ml-2 text-base sm:text-lg md:text-xl lg:text-2xl font-bold tracking-tight">Velora</h1>
+        </div>
+
+        <!-- Navigation - Hidden on mobile, visible on large screens -->
+        <ul class="hidden lg:flex items-center gap-4 xl:gap-6 2xl:gap-10 text-[11px] xl:text-[12px] 2xl:text-[13px] font-medium">
+            <li><a href="index.html" class="relative hover:text-yellow-400 duration-300 after:absolute after:left-0 after:-bottom-2 after:w-0 after:h-[2px] after:bg-yellow-400 after:duration-300 hover:after:w-full">Home</a></li>
+            <li><a href="models.html" class="relative hover:text-yellow-400 duration-300 after:absolute after:left-0 after:-bottom-2 after:w-0 after:h-[2px] after:bg-yellow-400 after:duration-300 hover:after:w-full">Models</a></li>
+            <li><a href="about.html" class="relative text-yellow-400 duration-300 after:absolute after:left-0 after:-bottom-2 after:w-full after:h-[2px] after:bg-yellow-400">About</a></li>
+            <li><a href="services.html" class="relative hover:text-yellow-400 duration-300 after:absolute after:left-0 after:-bottom-2 after:w-0 after:h-[2px] after:bg-yellow-400 after:duration-300 hover:after:w-full">Services</a></li>
+            <li><a href="contact.html" class="relative hover:text-yellow-400 duration-300 after:absolute after:left-0 after:-bottom-2 after:w-0 after:h-[2px] after:bg-yellow-400 after:duration-300 hover:after:w-full">Contact</a></li>
+        </ul>
+
+        <!-- Right Side -->
+        <div class="flex items-center gap-1.5 sm:gap-2 md:gap-3">
+            <button class="hidden sm:block px-2 sm:px-3 md:px-4 py-1 md:py-1.5 rounded-full border border-yellow-500 text-[8px] sm:text-[9px] md:text-[10px] lg:text-xs hover:bg-yellow-500 hover:text-black transition duration-300">
+                Book Test Drive
+            </button>
+            <button class="text-base sm:text-lg md:text-xl lg:text-2xl hover:text-yellow-400 transition">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+    </nav>
+</header>
+
+    <!-- ================= MAIN CONTENT ================= -->
+
+    <main class="pt-16 md:pt-20">
+
+        <!-- ================= BACK TO HOME ================= -->
+        <div class="max-w-[1600px] mx-auto px-4 md:px-8 pt-4">
+            <a href="./index.html" class="inline-flex items-center gap-2 text-gray-400 hover:text-yellow-400 transition duration-300 text-sm">
+                <i class="fa-solid fa-arrow-left"></i>
+                Back to Home
+            </a>
+        </div>
+        <!-- ================= BACK TO HOME END ================= -->
+
+        <!-- ================= HERO SECTION ================= -->
+
+        <section class="relative py-12 md:py-20 px-4 md:px-8 bg-gradient-to-b from-[#050505] to-[#0a0a0a] overflow-hidden">
+
+            <!-- Decorative Background -->
+            <div class="absolute top-0 right-0 w-96 h-96 bg-yellow-400/5 rounded-full blur-3xl"></div>
+            <div class="absolute bottom-0 left-0 w-80 h-80 bg-yellow-400/5 rounded-full blur-3xl"></div>
+
+            <div class="max-w-[1600px] mx-auto text-center relative z-10">
+
+                <span class="inline-block px-5 py-1.5 rounded-full border border-yellow-400/30 text-yellow-400 text-[10px] md:text-xs font-medium uppercase tracking-[4px] mb-4">
+                    <i class="fa-regular fa-star text-[8px] mr-2"></i> About Velora
+                </span>
+
+                <h1 class="text-4xl md:text-5xl lg:text-6xl font-bold leading-tight">
+                    <span class="text-white">Crafting</span>
+                    <span class="text-yellow-400">Excellence</span>
+                </h1>
+
+                <div class="flex items-center justify-center gap-3 mt-4">
+                    <div class="w-12 md:w-20 h-[2px] bg-gradient-to-r from-transparent to-yellow-400"></div>
+                    <i class="fa-solid fa-circle text-[6px] text-yellow-400"></i>
+                    <div class="w-12 md:w-20 h-[2px] bg-gradient-to-l from-transparent to-yellow-400"></div>
+                </div>
+
+                <p class="text-gray-400 mt-4 max-w-2xl mx-auto text-sm md:text-base leading-relaxed">
+                    Discover the story behind Velora – where passion meets precision and every vehicle is a masterpiece.
+                </p>
+
+                <!-- Quick Stats Bar -->
+                <div class="flex flex-wrap items-center justify-center gap-6 md:gap-10 mt-6">
+                    <div class="flex items-center gap-2 text-gray-400 text-xs">
+                        <span class="w-2 h-2 rounded-full bg-yellow-400"></span>
+                        <span><strong class="text-white">25+</strong> Years of Excellence</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-gray-400 text-xs">
+                        <span class="w-2 h-2 rounded-full bg-yellow-400"></span>
+                        <span><strong class="text-white">50+</strong> Luxury Models</span>
+                    </div>
+                    <div class="flex items-center gap-2 text-gray-400 text-xs">
+                        <span class="w-2 h-2 rounded-full bg-yellow-400"></span>
+                        <span><strong class="text-white">12K+</strong> Happy Customers</span>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ================= ABOUT CONTENT ================= -->
+
+        <section class="py-8 md:py-12 px-4 md:px-8 bg-[#050505]">
+
+            <div class="max-w-[1600px] mx-auto">
+
+                <div class="grid lg:grid-cols-2 gap-10 lg:gap-16 items-center">
+
+                    <!-- Left Image -->
+                    <div class="relative group">
+                        <div class="absolute -inset-1 bg-gradient-to-r from-yellow-400/20 to-yellow-500/10 rounded-2xl blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
+                        <div class="relative h-[300px] md:h-[450px] lg:h-[520px] rounded-2xl overflow-hidden border border-white/10 group-hover:border-yellow-400/30 transition-all duration-500">
+                            <img src="../images/About.jpg" alt="About Velora" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105">
+                            <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent"></div>
+                            <!-- Badge on image -->
+                            <div class="absolute bottom-4 left-4 right-4 flex items-center justify-between">
+                                <span class="text-white text-xs font-medium bg-black/50 px-3 py-1.5 rounded-full backdrop-blur-sm border border-white/10">
+                                    <i class="fa-regular fa-clock mr-1"></i> Since 1998
+                                </span>
+                                <span class="text-yellow-400 text-xs font-medium bg-black/50 px-3 py-1.5 rounded-full backdrop-blur-sm border border-yellow-400/20">
+                                    <i class="fa-regular fa-gem mr-1"></i> Premium Quality
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right Content -->
+                    <div>
+
+                        <div class="flex items-center gap-3 mb-4">
+
+                            <span class="uppercase tracking-[5px] text-yellow-400 text-xs font-medium">
+                                Our Story
+                            </span>
+
+                            <div class="w-14 h-[2px] bg-yellow-400"></div>
+
+                        </div>
+
+                        <h2 class="text-3xl md:text-4xl font-bold leading-tight mb-6">
+
+                            Passion for
+                            <span class="text-yellow-400">
+                                Perfection
+                            </span>
+
+                        </h2>
+
+                        <p class="text-gray-400 leading-8 text-[15px] mb-4">
+
+                            Founded with a vision to redefine automotive luxury,
+                            Velora combines decades of engineering expertise with
+                            uncompromising attention to detail.
+
+                        </p>
+
+                        <p class="text-gray-400 leading-8 text-[15px] mb-8">
+
+                            Every Velora vehicle is crafted by master artisans using
+                            the finest materials and cutting-edge technology,
+                            ensuring an unparalleled driving experience.
+
+                        </p>
+
+                        <!-- Features List -->
+                        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-8">
+                            <div class="flex items-center gap-3 bg-white/5 rounded-xl px-4 py-3 border border-white/5 hover:border-yellow-400/30 transition-all duration-300">
+                                <div class="w-8 h-8 rounded-full bg-yellow-400/10 flex items-center justify-center flex-shrink-0">
+                                    <i class="fa-solid fa-check text-yellow-400 text-xs"></i>
+                                </div>
+                                <span class="text-white text-sm">Handcrafted Quality</span>
+                            </div>
+                            <div class="flex items-center gap-3 bg-white/5 rounded-xl px-4 py-3 border border-white/5 hover:border-yellow-400/30 transition-all duration-300">
+                                <div class="w-8 h-8 rounded-full bg-yellow-400/10 flex items-center justify-center flex-shrink-0">
+                                    <i class="fa-solid fa-check text-yellow-400 text-xs"></i>
+                                </div>
+                                <span class="text-white text-sm">Premium Materials</span>
+                            </div>
+                            <div class="flex items-center gap-3 bg-white/5 rounded-xl px-4 py-3 border border-white/5 hover:border-yellow-400/30 transition-all duration-300">
+                                <div class="w-8 h-8 rounded-full bg-yellow-400/10 flex items-center justify-center flex-shrink-0">
+                                    <i class="fa-solid fa-check text-yellow-400 text-xs"></i>
+                                </div>
+                                <span class="text-white text-sm">Innovation First</span>
+                            </div>
+                            <div class="flex items-center gap-3 bg-white/5 rounded-xl px-4 py-3 border border-white/5 hover:border-yellow-400/30 transition-all duration-300">
+                                <div class="w-8 h-8 rounded-full bg-yellow-400/10 flex items-center justify-center flex-shrink-0">
+                                    <i class="fa-solid fa-check text-yellow-400 text-xs"></i>
+                                </div>
+                                <span class="text-white text-sm">Lifetime Warranty</span>
+                            </div>
+                        </div>
+
+                        <!-- Stats -->
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+
+                            <div class="bg-gradient-to-b from-[#111111] to-[#0a0a0a] rounded-2xl border border-white/5 hover:border-yellow-400/30 transition-all duration-300 py-5 text-center group hover:-translate-y-1">
+                                <h3 class="text-3xl md:text-4xl font-bold text-yellow-400 group-hover:scale-110 transition-transform duration-300">
+                                    25+
+                                </h3>
+                                <p class="text-gray-400 text-xs mt-1">Years</p>
+                            </div>
+
+                            <div class="bg-gradient-to-b from-[#111111] to-[#0a0a0a] rounded-2xl border border-white/5 hover:border-yellow-400/30 transition-all duration-300 py-5 text-center group hover:-translate-y-1">
+                                <h3 class="text-3xl md:text-4xl font-bold text-yellow-400 group-hover:scale-110 transition-transform duration-300">
+                                    50+
+                                </h3>
+                                <p class="text-gray-400 text-xs mt-1">Models</p>
+                            </div>
+
+                            <div class="bg-gradient-to-b from-[#111111] to-[#0a0a0a] rounded-2xl border border-white/5 hover:border-yellow-400/30 transition-all duration-300 py-5 text-center group hover:-translate-y-1">
+                                <h3 class="text-3xl md:text-4xl font-bold text-yellow-400 group-hover:scale-110 transition-transform duration-300">
+                                    12K+
+                                </h3>
+                                <p class="text-gray-400 text-xs mt-1">Customers</p>
+                            </div>
+
+                            <div class="bg-gradient-to-b from-[#111111] to-[#0a0a0a] rounded-2xl border border-white/5 hover:border-yellow-400/30 transition-all duration-300 py-5 text-center group hover:-translate-y-1">
+                                <h3 class="text-3xl md:text-4xl font-bold text-yellow-400 group-hover:scale-110 transition-transform duration-300">
+                                    99%
+                                </h3>
+                                <p class="text-gray-400 text-xs mt-1">Satisfaction</p>
+                            </div>
+
+                        </div>
+
+                        <!-- Button -->
+                        <button class="mt-8 bg-yellow-400 text-black font-semibold px-8 py-3 rounded-full hover:bg-yellow-500 transition-all duration-300 hover:shadow-[0_10px_30px_rgba(245,197,66,0.3)] hover:scale-105 inline-flex items-center gap-2">
+
+                            Learn More
+                            <i class="fa-solid fa-arrow-right"></i>
+
+                        </button>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- ================= VALUES SECTION ================= -->
+
+        <section class="py-10 md:py-14 px-4 md:px-8 bg-[#0a0a0a]">
+
+            <div class="max-w-[1600px] mx-auto">
+
+                <div class="text-center mb-10 md:mb-12">
+                    <p class="uppercase tracking-[4px] text-yellow-400 text-[10px] md:text-xs font-medium mb-2">
+                        Our Core Values
+                    </p>
+                    <h2 class="text-2xl md:text-3xl lg:text-4xl font-bold">
+                        What Drives <span class="text-yellow-400">Us</span>
+                    </h2>
+                    <div class="w-12 h-[2px] bg-yellow-400 mx-auto mt-3"></div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+                    <div class="bg-[#111111] rounded-2xl p-6 border border-white/5 hover:border-yellow-400/30 transition-all duration-500 hover:-translate-y-2 text-center group">
+                        <div class="w-16 h-16 rounded-2xl bg-yellow-400/10 flex items-center justify-center mx-auto mb-4 group-hover:bg-yellow-400 transition-all duration-500">
+                            <i class="fa-regular fa-gem text-2xl text-yellow-400 group-hover:text-black transition-all duration-500"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white group-hover:text-yellow-400 transition-colors">Luxury</h3>
+                        <p class="text-gray-400 text-sm mt-2 leading-relaxed">Uncompromising quality in every detail</p>
+                    </div>
+
+                    <div class="bg-[#111111] rounded-2xl p-6 border border-white/5 hover:border-yellow-400/30 transition-all duration-500 hover:-translate-y-2 text-center group">
+                        <div class="w-16 h-16 rounded-2xl bg-yellow-400/10 flex items-center justify-center mx-auto mb-4 group-hover:bg-yellow-400 transition-all duration-500">
+                            <i class="fa-solid fa-gauge-high text-2xl text-yellow-400 group-hover:text-black transition-all duration-500"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white group-hover:text-yellow-400 transition-colors">Performance</h3>
+                        <p class="text-gray-400 text-sm mt-2 leading-relaxed">Engineered for the thrill of driving</p>
+                    </div>
+
+                    <div class="bg-[#111111] rounded-2xl p-6 border border-white/5 hover:border-yellow-400/30 transition-all duration-500 hover:-translate-y-2 text-center group">
+                        <div class="w-16 h-16 rounded-2xl bg-yellow-400/10 flex items-center justify-center mx-auto mb-4 group-hover:bg-yellow-400 transition-all duration-500">
+                            <i class="fa-regular fa-lightbulb text-2xl text-yellow-400 group-hover:text-black transition-all duration-500"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white group-hover:text-yellow-400 transition-colors">Innovation</h3>
+                        <p class="text-gray-400 text-sm mt-2 leading-relaxed">Pushing boundaries with cutting-edge tech</p>
+                    </div>
+
+                    <div class="bg-[#111111] rounded-2xl p-6 border border-white/5 hover:border-yellow-400/30 transition-all duration-500 hover:-translate-y-2 text-center group">
+                        <div class="w-16 h-16 rounded-2xl bg-yellow-400/10 flex items-center justify-center mx-auto mb-4 group-hover:bg-yellow-400 transition-all duration-500">
+                            <i class="fa-regular fa-heart text-2xl text-yellow-400 group-hover:text-black transition-all duration-500"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white group-hover:text-yellow-400 transition-colors">Passion</h3>
+                        <p class="text-gray-400 text-sm mt-2 leading-relaxed">Driven by love for automotive excellence</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="bg-[#0a0a0a] border-t border-white/5 py-6 md:py-10 px-4 md:px-8">
+
+        <div class="max-w-[1600px] mx-auto">
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-8">
+
+                <div>
+                    <div class="flex items-center mb-2">
+                        <img src="../images/logo.png" alt="Velora Logo" class="w-8 h-8 object-contain">
+                        <h2 class="text-lg font-bold ml-2">Velora</h2>
+                    </div>
+                    <p class="text-gray-400 text-xs leading-relaxed">
+                        Experience the pinnacle of automotive luxury and performance.
+                    </p>
+                    <div class="flex items-center gap-2 mt-3">
+                        <a href="#" class="w-8 h-8 rounded-full bg-white/5 hover:bg-yellow-400 hover:text-black flex items-center justify-center transition duration-300">
+                            <i class="fa-brands fa-facebook-f text-xs"></i>
+                        </a>
+                        <a href="#" class="w-8 h-8 rounded-full bg-white/5 hover:bg-yellow-400 hover:text-black flex items-center justify-center transition duration-300">
+                            <i class="fa-brands fa-twitter text-xs"></i>
+                        </a>
+                        <a href="#" class="w-8 h-8 rounded-full bg-white/5 hover:bg-yellow-400 hover:text-black flex items-center justify-center transition duration-300">
+                            <i class="fa-brands fa-instagram text-xs"></i>
+                        </a>
+                        <a href="#" class="w-8 h-8 rounded-full bg-white/5 hover:bg-yellow-400 hover:text-black flex items-center justify-center transition duration-300">
+                            <i class="fa-brands fa-youtube text-xs"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div>
+                    <h3 class="text-white font-bold text-sm mb-2">Quick Links</h3>
+                    <ul class="space-y-1.5 text-xs">
+                        <li><a href="index.html" class="text-gray-400 hover:text-yellow-400 transition duration-300">Home</a></li>
+                        <li><a href="models.html" class="text-gray-400 hover:text-yellow-400 transition duration-300">Models</a></li>
+                        <li><a href="about.html" class="text-gray-400 hover:text-yellow-400 transition duration-300">About Us</a></li>
+                        <li><a href="services.html" class="text-gray-400 hover:text-yellow-400 transition duration-300">Services</a></li>
+                        <li><a href="gallery.html" class="text-gray-400 hover:text-yellow-400 transition duration-300">Gallery</a></li>
+                        <li><a href="contact.html" class="text-gray-400 hover:text-yellow-400 transition duration-300">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-white font-bold text-sm mb-2">Support</h3>
+                    <ul class="space-y-1.5 text-xs">
+                        <li><a href="#" class="text-gray-400 hover:text-yellow-400 transition duration-300">FAQ</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-yellow-400 transition duration-300">Privacy Policy</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-yellow-400 transition duration-300">Terms of Service</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-yellow-400 transition duration-300">Cookie Policy</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-yellow-400 transition duration-300">Sitemap</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3 class="text-white font-bold text-sm mb-2">Newsletter</h3>
+                    <p class="text-gray-400 text-xs mb-2">Subscribe for updates on new models.</p>
+                    <form class="flex flex-col sm:flex-row gap-1.5">
+                        <input type="email" placeholder="Your email" class="flex-1 px-2.5 py-2 rounded-xl bg-white/5 border border-white/10 text-white placeholder-gray-500 focus:outline-none focus:border-yellow-400 transition text-xs">
+                        <button type="submit" class="px-4 py-2 rounded-xl bg-yellow-400 text-black font-semibold hover:bg-yellow-500 transition duration-300 text-xs whitespace-nowrap">
+                            Subscribe
+                        </button>
+                    </form>
+                </div>
+
+            </div>
+
+            <div class="mt-6 pt-4 border-t border-white/5 flex flex-col md:flex-row items-center justify-between gap-2">
+                <p class="text-gray-500 text-xs">&copy; 2025 Velora. All rights reserved.</p>
+                <div class="flex items-center gap-4 text-xs text-gray-500">
+                    <a href="#" class="hover:text-yellow-400 transition">Privacy Policy</a>
+                    <a href="#" class="hover:text-yellow-400 transition">Terms of Service</a>
+                    <a href="#" class="hover:text-yellow-400 transition">Cookies</a>
+                </div>
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
